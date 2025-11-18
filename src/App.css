@@ -1,0 +1,18 @@
+
+body{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.nav{
+    background-color: black;
+    color: aliceblue;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;border-radius: 10px;
+
+    
+}
+

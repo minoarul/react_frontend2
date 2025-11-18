@@ -1,0 +1,12 @@
+const Robotics=()=>{
+    return(
+         <div style={{ backgroundColor: "#e6f7ff", padding: "15px", borderRadius: "10px", marginTop: "15px" }}>
+          <h3>Robotics in Chennai</h3>
+          <p>• IIT Madras Robotics Research Center</p>
+          <p>• Automation companies in OMR</p>
+          <p>• Robotics startups in Chennai</p>
+          <p>• Robotics workshops and competitions</p>
+        </div>
+    )
+}
+export default Robotics
